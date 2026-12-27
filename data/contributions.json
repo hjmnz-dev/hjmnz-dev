@@ -1,15 +1,15 @@
 {
  "username": "hjmnz-dev",
- "fetched": "2026-12-26",
+ "fetched": "2026-12-27",
  "stats": {
-  "total": 579,
-  "current_streak": 11,
+  "total": 580,
+  "current_streak": 12,
   "longest_streak": 18,
   "best_day": {
    "date": "2026-10-06",
    "count": 93
   },
-  "active_days": 68,
+  "active_days": 69,
   "months": {
    "2025-12": 0,
    "2026-01": 0,
@@ -23,45 +23,10 @@
    "2026-09": 84,
    "2026-10": 368,
    "2026-11": 86,
-   "2026-12": 24
+   "2026-12": 25
   }
  },
  "days": [
-  {
-   "date": "2025-12-21",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-22",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-23",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-24",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-25",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-26",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-27",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-12-28",
    "level": 0,
@@ -1879,6 +1844,11 @@
   },
   {
    "date": "2026-12-26",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-27",
    "level": 0,
    "count": 0
   }
